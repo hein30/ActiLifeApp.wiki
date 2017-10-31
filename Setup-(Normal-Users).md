@@ -14,10 +14,21 @@ OpenJSCAD is a software that generates .stl(ASCII) files from .jscad files. An o
 Download and install appropriate version of [here](https://nodejs.org/en/download/). It is generally a better idea to use LTS versions rather the current versions. 
 Node.js installation for linux is different. 
 
-Check if Node.js has been installed correctly by opening a command terminal and running the below commands.
+Check if Node.js has been installed correctly by opening a command terminal and run the following commands one after another.
+     
     node -v
     npm -v 
 
+A successful installation should look very similar to the following screenshot. ![Successful node.js installation ](https://i.imgur.com/QJutQOh.png)
+
+### 2. Git Installation 
+Another prerequisite software needed to download and install OpenJSCAD. Download [here](https://git-for-windows.github.io/) and install using the default settings. 
+
+Check if Git has been installed properly by running the following command in the terminal.
+
+    git -v
+
+A successful installation should look very similar to the following screenshot. ![Successful Git installation](https://i.imgur.com/ZfUDTWv.png)
 
 ### 3. OpenJSCAD Installation
 After successful installation of node.js, open command terminal and enter the following line to install OpenJSCAD. 
