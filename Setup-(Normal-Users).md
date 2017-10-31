@@ -11,7 +11,7 @@ OpenJSCAD is a software that generates .stl(ASCII) files from .jscad files. An o
 3. Install OpenJSCAD
 
 ### 1. Node.js Installation
-Download and install appropriate version of [here](https://nodejs.org/en/download/). It is generally a better idea to use LTS versions rather the current versions. 
+Download and install appropriate version [here](https://nodejs.org/en/download/). It is generally a better idea to use LTS versions rather the current versions. 
 Node.js installation for linux is different. 
 
 Check if Node.js has been installed correctly by opening a command terminal and run the following commands one after another.
