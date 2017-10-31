@@ -7,15 +7,19 @@ Download [required version](http://www.oracle.com/technetwork/java/javase/overvi
 OpenJSCAD is a software that generates .stl(ASCII) files from .jscad files. An online version of this can be found [here](https://openjscad.org). In order to automate the 3D model generation, we need to install an offline version in our local machine. The installation process is as follow: 
 
 1. Install Node.js
-2. Install OpenJSCAD
+2. Install Git
+3. Install OpenJSCAD
 
 ### 1. Node.js Installation
 Download and install appropriate version of [here](https://nodejs.org/en/download/). It is generally a better idea to use LTS versions rather the current versions. 
 Node.js installation for linux is different. 
 
-Check if Node.js has been installed correctly. 
+Check if Node.js has been installed correctly by opening a command terminal and running the below commands.
+    node -v
+    npm -v 
 
-### 2. OpenJSCAD Installation
+
+### 3. OpenJSCAD Installation
 After successful installation of node.js, open command terminal and enter the following line to install OpenJSCAD. 
 
     npm install -g @jscad/openjscad
