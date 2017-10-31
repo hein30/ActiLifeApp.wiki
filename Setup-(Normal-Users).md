@@ -21,6 +21,7 @@ Check if Node.js has been installed correctly by opening a command terminal and 
 
 A successful installation should look very similar to the following screenshot. ![Successful node.js installation ](https://i.imgur.com/QJutQOh.png)
 
+
 ### 2. Git Installation 
 Another prerequisite software needed to download and install OpenJSCAD. Download [here](https://git-for-windows.github.io/) and install using the default settings. 
 
@@ -30,8 +31,14 @@ Check if Git has been installed properly by running the following command in the
 
 A successful installation should look very similar to the following screenshot. ![Successful Git installation](https://i.imgur.com/ZfUDTWv.png)
 
+
 ### 3. OpenJSCAD Installation
 After successful installation of node.js, open command terminal and enter the following line to install OpenJSCAD. 
 
     npm install -g @jscad/openjscad
 
+Check if OpenJSCAD has been installed successfully by running the following command in the terminal. 
+
+    openjscad
+
+A successful installation should look very similar to the following screenshot. ![Successful openjscad installation](https://i.imgur.com/Y1sogeF.png)
